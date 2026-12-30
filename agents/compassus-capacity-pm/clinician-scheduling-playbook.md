@@ -1,0 +1,357 @@
+# Clinician Scheduling Playbook
+
+> **Draft v0.1, not for field use yet.** Part A is written for clinicians. Part B is for the project team:
+> where each play came from, what is unproven, and how to test it. No field clinician has reviewed this.
+> Every play works with HCHB as it is today and needs no new tool.
+
+---
+
+# Part A: The field guide
+
+## The idea
+
+You run your own week. After the plan of care is set, nobody schedules your routine visits but you. Six
+decisions shape how that week goes, and the early ones are worth the most.
+
+| # | Decision | When | The one thing to get right |
+|---|---|---|---|
+| 1 | **Set up the episode** | Writing the plan of care | Put each visit with the right discipline from the start |
+| 2 | **Plan the week** | Before the week starts | Place what can't move, then fit the rest around it |
+| 3 | **Build the day** | The day before | Get the first visit in at 8 or 9 |
+| 4 | **Confirm** | At the door, then the day before | Offer a time range; don't ask an open question |
+| 5 | **Recover** | When a visit falls through | Call early, with a specific request |
+| 6 | **Answer the extra ask** | When the branch needs more | Size the whole ask, then yes, no, or a trade |
+
+**Four things come before any efficiency move:**
+
+- **Clinical need.** If your read of the patient conflicts with the route, the patient wins.
+- **Scope and competency.** Don't take or hand off a visit outside them.
+- **Date-bound visits and ordered frequency.** They don't move for convenience.
+- **Your hard stop and time off.** They are limits, not opening offers.
+
+---
+
+## Featured: The patient conversation
+
+*Strong clinicians get the time they need most days, and patients still feel looked after. It's a skill, and
+it can be learned. Say these in your own words.*
+
+### The five moves
+
+1. **Lead with the reason, and make it theirs.** "I want to see that wound before you've been on your feet
+   all day" works better than "I have an opening."
+2. **Offer a window.** "What time works for you?" gives your day away.
+3. **Stop talking.** Let them answer. Most people talk themselves out of a good offer by filling the silence.
+4. **If they hesitate, ask why before you move.** The reason tells you whether to build around it or work
+   with it.
+5. **Close it.** Repeat the day and window, and have them write it on the home calendar.
+
+### Landing the 8 or 9am visit
+
+| Approach | Sounds like |
+|---|---|
+| **Ask in person, before you leave** | "Let's set Thursday now. I'll come to you first, between 8 and 10." |
+| **Make first a benefit** | "If you're my first stop, I'm less likely to be running late." |
+| **Tie it to their care** | "I'd like to check your blood pressure early, before the day gets going." |
+| **Take away the pressure** | "Don't get dressed up or tidy for me. Robe and coffee is fine." |
+| **Offer two you can live with** | "I can do 8 to 10 or 9 to 11. Which is easier?" |
+| **Ask for a trial** | "Try the early time this week. If it's miserable, tell me and we'll rethink it." |
+| **Make it the routine** | "Let's make Tuesdays and Thursdays our mornings, so you never have to wonder." |
+
+Use only reasons that are true for that patient. Trust is what makes the next call easy.
+
+### Hard limit or preference?
+
+| Build around it | Work with it |
+|---|---|
+| Dialysis or a doctor's appointment | "After lunch is better" |
+| Caregiver must be present | "Not Mondays" |
+| Patient won't be home | "I'm not a morning person" |
+
+A preference can hide a real reason: pain on waking, a water pill, a bad night, embarrassment about needing
+help to dress. Ask once, kindly. If there's a real reason, it moves to the left column and into the
+coordination note.
+
+### When they push back on the time
+
+| They say | Try |
+|---|---|
+| **"That's too early."** | "What makes the morning hard?" Then: "What if I came at the later end, closer to 10?" |
+| **"The other nurse comes at 2."** | "I know that's been working. My route is different, and mornings are when I can be reliable for you. Can we try it this week?" |
+| **"Just come whenever."** | "I'd rather you be able to count on me. Let's say between 8 and 10." |
+| **"I need an exact time."** | "I can't promise one honestly, because someone before you may need extra help. I can promise the window, and a call if I'm running late." |
+| **"Ask my daughter."** | "Happy to. Is she the one who needs to be there, or does she just keep the calendar?" Check who you're allowed to speak with. |
+| **"Call me tomorrow."** | "I'll pencil you in for 8 to 10 so you have a spot. Call me tonight if it won't work." Only if they agree to it. |
+
+### When they don't want the visit
+
+A refusal is information first and a scheduling problem second. **Ask, connect, shrink, move:**
+
+1. **Ask:** "What's going on today?" Listen for pain, a fall, dizziness, low mood, confusion or trouble at home.
+2. **Connect** the visit to something they want: getting to church, the stairs, staying out of the hospital.
+3. **Shrink it:** offer a gentler visit, if that's still a clinically useful one.
+4. **Move it:** offer another day this week before you let it go.
+
+| They say | Try |
+|---|---|
+| **"I don't feel like PT today."** | "Fair enough. Is it pain, or just one of those days? Let me come and we'll go by how you feel. If all we do is check how you're moving, that still helps me." |
+| **"I'm too tired."** | "Is this your usual tired, or different?" If it's different, that's a reason to be seen or to call the physician, not to skip. |
+| **"I'm doing fine, I don't need it."** | "I'm glad. Let me see it for myself. If you're ready to need us less, that's a good conversation to have." |
+| **"It hurts too much."** | "Then I want to hear about that. When did it start?" Assess before you schedule anything. |
+| **"You people come too often."** | "That's a lot of knocks on the door. Let me see who's coming when, and whether we can spread it out." |
+| **"I have company."** | "Enjoy them. I can come before they arrive, or tomorrow between 9 and 11." |
+
+### When no means no
+
+Patients have the right to refuse. Ask why once, make one real offer, then respect the answer.
+
+- **Don't** use guilt or fear, mention losing coverage as a threat, or invent a reason.
+- **Do** say: "That's your call, and I respect it. I'll let your doctor know we missed today. When can I see
+  you next?"
+- **Call your clinical manager or the physician the same day** if the refusal comes with new symptoms,
+  confusion, a safety concern, or a treatment that can't wait. Use 911 for an emergency.
+- **If the same patient refuses again and again,** stop working on the time. Talk about the plan: goals,
+  frequency, and whether they want this care.
+- **Write down the reason in their words.** "Refused" tells the next person nothing.
+
+### Hold the line as a team
+
+If one clinician always gives in, the patient expects it from everyone. Put what works in the coordination
+note: "Does well with 8 to 10. Needs 30 minutes' warning. Daughter leaves at 11."
+
+---
+
+## 1. Set up the episode
+
+*The schedule you fight in week three was written on day one.*
+
+- **1.1 Read the payer note first.** The auth team records the payer's rules in a coordination note at
+  verification. Check it before you plot frequency. Clinical need sets the frequency; the note tells you
+  what will need more authorization, and when to start asking.
+- **1.2 Assign the right discipline now.** If an LPN, PTA or COTA can appropriately do a routine visit, plot
+  it that way at the start. Changing it later has to go back through the scheduler.
+- **1.3 Write down what you learned at the door.** Caregiver hours, dialysis days, parking, who must be
+  present. Put it in the coordination note so the next person doesn't relearn it.
+- **1.4 Set expectations at the first visit.** Tell the patient you give a time range, that times can
+  shift, and that mornings are likely.
+
+> **Say:** "We'll see you twice a week to start. I'll give you a two-hour window rather than an exact time,
+> because sometimes the patient before you needs more of me. You'd get the same from me."
+
+## 2. Plan the week
+
+*The Medicare week runs Sunday through Saturday. Ordered visits are counted inside it.*
+
+Work in this order:
+
+1. **Place what can't move.** Starts and resumptions of care, recerts, OASIS visits, 30-day therapy
+   reassessments, aide supervisory visits, timed labs, IVs and wound care.
+2. **Block your own limits.** Hard stop, time off, lunch, documentation time.
+3. **Group the rest by drive time,** not by distance on the map.
+4. **Put flexible routine visits early in the week.** If one falls through on Tuesday, you have days to make
+   it up. On Friday you may not.
+5. **Leave room for an admission** if you're the one who takes them. You only see seven days ahead, so ask
+   the scheduler what is pending in your area.
+
+- **2.1 Know your flexible visits.** Mark two or three each week that could safely move. They are what
+  you'll use when something breaks (Decision 5).
+- **2.2 Ask about pending visits.** Visits waiting on authorization don't appear on your calendar. A
+  light-looking Thursday may not be light.
+
+## 3. Build the day
+
+*It's rarely hard to fill an afternoon. It's hard to fill 8am.*
+
+- **3.1 Win the first slot.** A first visit at 8 or 9 is the biggest lever you have on your day. Offer it
+  first to patients who are up early or live near your starting point.
+- **3.2 Anchor, then fill.** Fixed visits go in first, routine visits around them, then adjust for
+  caregiver windows, appointments and infection control.
+- **3.3 Count the whole day.** Visit, drive, note and phone calls. If it only fits when you leave out the
+  charting, it doesn't fit.
+- **3.4 Chart as you go.** Protect one midday block. Finish admission and discharge notes the same day
+  where you can.
+- **3.5 Put the unpredictable visit where it does least damage.** If a wound visit might run long, don't
+  put it right before a timed one.
+
+## 4. Confirm
+
+*The goal is to get the time that works, without spending your evening on the phone. The wording is in
+[The patient conversation](#featured-the-patient-conversation).*
+
+- **4.1 Book the next visit before you leave this one.** Agree the day and window face to face, and write it
+  on the calendar in the home. The day-before call becomes a quick check.
+- **4.2 Call the hard ones first.** Confirm your 8am before the rest. The day hangs on it.
+- **4.3 Always a range, never an exact time.**
+
+## 5. Recover
+
+*A cancellation the evening before is a problem you can fix. At noon the same day, often it isn't.*
+
+1. **Rebook the patient on the same call,** inside the same Sunday–Saturday week if you can.
+2. **Pull one of your flexible visits forward.** Check that the patient agrees, the spacing makes clinical
+   sense, and it isn't date-bound.
+3. **Still have a gap? Tell the branch right away, and be specific.**
+
+> **Say:** "I have 10:30 to 12 open tomorrow, I'll be in West Ashley, and I can go about 15 minutes
+> either way. Can you let me know by 4?"
+
+4. **No answer by your deadline? Close the gap yourself.** Use it for charting, calls or an earlier finish.
+5. **Missed for good? Document it the same day,** with the reason. The physician has to be notified within
+   48 hours, and that clock depends on your note.
+
+**Choosing in HCHB:**
+
+| Choose | When |
+|---|---|
+| **Reschedule** | You'll still see the patient, on another day |
+| **Reassign** | Someone else should go, and you can say who and why |
+| **Decline** | You can't take it and have no one to suggest. Tell the scheduler why; HCHB won't capture it |
+| **Miss** | The visit won't happen this week |
+
+- **5.1 Hand visits back before you accept the day.** Once you accept a visit, the office can't remove it
+  from your device. After that, it takes a phone call.
+- **5.2 Calling out sick? Give the branch a head start.** Say who must be seen today and who can safely wait.
+  Nobody else knows it as fast.
+- **5.3 If the branch says a missed visit puts the period at risk,** the question is whether the patient
+  still needs the visit and it can be made up. Never add a visit for payment reasons alone.
+
+## 6. Answer the extra ask
+
+*An extra visit is a favor you choose to give. Yes, no and "yes, if" are all good answers.*
+
+- **6.1 Size it before you answer.** Ask: Where? What kind of visit? How long is the drive from my last
+  stop? How long is the note? When do you need to know?
+- **6.2 Trade when you can.** "Yes, if my Thursday routine visit in Mt Pleasant can go to the LPN."
+- **6.3 Say no early and plainly.** A fast no helps the scheduler more than a slow maybe.
+- **6.4 Say if you're always the one asked.** If you've taken the last several, tell your clinical manager.
+  It's a branch problem, not a complaint.
+
+> **Yes:** "I can do it if I'm there by 2 and done by 3:30. I have a hard stop at 5."
+>
+> **No:** "I can't today. I could take one Thursday morning near Johns Island."
+
+---
+
+## What changes by role
+
+| Role | Protect | Watch for |
+|---|---|---|
+| **RN** | Time for admissions, resumptions and recerts | Routine visits an LPN could take |
+| **PT / OT / ST** | Evals, starts, 30-day reassessments | Keeping routine visits a PTA or COTA could take; shared therapy visit limits with some payers |
+| **LPN / PTA / COTA** | A full, well-routed routine week | Quiet weeks, then several days of visits landing at once. Ask early what's coming |
+| **Aide** | Consistent times for personal care | Supervisory visits are due every 14 days. Tell the RN when a patient's needs change |
+| **Per diem / float** | Clear availability, updated often | Saying yes without knowing the drive and the note |
+| **New to home health** | The first slot, and your confidence on the phone | Letting patients set your whole day. Practice the scripts with a strong peer |
+
+## Pick your version of a good week
+
+Efficiency should buy you something. What it buys is your call.
+
+- **A fuller week:** use the time for more visits. Tell the scheduler you want them.
+- **A calmer week:** same visits, less driving, charting done by the time you're home.
+- **A fixed week:** the same hours every week, built around your life.
+
+---
+
+## What the branch owes you
+
+*Proposed. Leadership has not agreed to any of this, and Part A shouldn't go out until it has.*
+
+1. **A fast answer** when you offer open time, or an honest "nothing close by."
+2. **Time off honored.** Nothing booked over it.
+3. **Honest asks:** location, drive, visit type and note, up front.
+4. **A no without a penalty,** including the Decline option in HCHB.
+5. **Asks spread fairly,** not sent to whoever said yes last time.
+6. **Time to plan and confirm that isn't your evening.**
+
+---
+
+# Part B: For the project team
+
+## Evidence behind the plays
+
+- **Documented:** in our discovery records, whether as process fact or as a session participant's experience
+- **Hypothesis:** from the AI-written SME perspectives or the workbook's clinician voice; not field-tested
+- **New:** drafted for this playbook; no source behind it yet
+
+| Play | Status | Source |
+|---|---|---|
+| **Conversation:** why it matters | Documented | CN-44; `[T:387-393]`. The session says strong clinicians have "life hacks" but doesn't record them |
+| **Conversation:** hard limit vs preference | Documented | Process facts, "day-before negotiation" |
+| **Conversation:** "don't feel like PT" can be talked through | Documented example, new wording | `[T:402-403]` |
+| **Conversation:** hold the line as a team | Documented problem, new remedy | `[T:389-390]` |
+| **Conversation:** five moves, all scripts, refusal steps | New | None. **Highest priority to test** |
+| 1.1 Payer note first | Documented | CN-33, CN-13; process facts, "Authorization" |
+| 1.2 Right discipline now | Documented | CN-24, CN-45 |
+| 1.3 Record what you learn | Hypothesis | Workbook CL-07; the note itself is documented in process facts |
+| 1.4 Set expectations at first visit | New | Range principle from `[T:398]` |
+| 2 Placement order | Hypothesis | Day-in-the-Life sheet; CN-02, CN-04 |
+| 2 Flexible visits early in the week | New | Reasoned from `[T:235]` |
+| 2.1 Mark flexible visits | New | Built on the pull-forward step in the discovery session |
+| 2.2 Ask about pending visits | Documented problem, new remedy | CN-22, CN-29 |
+| 3.1 First slot at 8 or 9 | Documented | CN-44; `[T:391-393]` |
+| 3.2 Anchor, then fill | Hypothesis | Day-in-the-Life sheet |
+| 3.3–3.4 Count the whole day; chart as you go | Hypothesis | Field RN perspective §3; Day-in-the-Life sheet |
+| 3.5 Place the unpredictable visit | New | None |
+| 4.1 Book at the door | New | CL-12 covers rebooking at the door; the home calendar is in the discovery facts |
+| 4.2 Call the hard ones first | New | Follows from 3.1 |
+| 4.3 Range, not a time | Documented | `[T:398-399]` |
+| 5 Rebook, pull forward, tell the branch | Documented practice, new sequence | Process facts; CN-41 |
+| 5 Specific request with a deadline | New | Responds to CN-41 |
+| 5 HCHB choices | Documented | Process facts, "five dispositions" |
+| 5.1 Hand back before accepting | Documented limit, new advice | MASTER, "Important Constraint" |
+| 5.2 Call-out head start | New | Responds to `[T:193-195]` |
+| 5.3 Missed visit and payment risk | Documented process; guardrail is new | CN-05; `[T:233-236]` |
+| 6 Sizing, trading, fairness | Hypothesis | Field RN perspective §5–6; CL-04 |
+| Good-week versions | Hypothesis | Workbook clinician archetypes |
+
+**Leave the archetype labels out of anything clinicians see.** Names like "Scarred / Low-trust" are a
+planning lens for leaders. In a field guide they would read as a verdict.
+
+## Resolve before field use
+
+| # | Question | Who |
+|---|---|---|
+| 1 | **Will leadership commit to the six branch promises?** Decisions 5 and 6 fail without the first and fourth. Clinicians stopped offering open time because the branch was slow (CN-41) | Branch and division leadership |
+| 2 | **Can clinicians really use Decline?** Process facts say some are told never to | DCS leadership |
+| 3 | **Is the 48-hour physician notice a regulation or our policy?** Our records call it a Medicare requirement but cite no rule. The guide holds either way; the label should be right | Compliance |
+| 4 | **When do clinicians accept visits?** One source says the day before, another says in bulk that morning. Play 5.1 depends on it | Field clinicians |
+| 5 | **Where is rapid reschedule switched on?** It decides whether an in-week move creates scheduler work | HCHB admin, by branch |
+| 6 | **How do pay type and union rules change this?** Trading visits lands differently for per-visit, salaried, hourly and union staff (CN-50, CN-51) | HR, labor relations |
+| 7 | **Are the refusal scripts acceptable?** Patient rights, documentation and same-day escalation need sign-off | Compliance, DCS leadership |
+| 8 | **What can LPNs and assistants do in each state and for each payer?** | Clinical and compliance |
+
+## Test it with 3–5 clinicians
+
+**Who:** a tenured RN, a PT, an LPN or PTA, someone under a year in home health, and a per diem if possible.
+Include at least one person who is skeptical of the branch.
+
+**How:** 45 minutes each, using their real last week, with no patient names. Ask before showing the playbook:
+
+1. Walk me through last Tuesday. Where did the day go wrong?
+2. How do you get someone to take an 8am visit? What are your exact words?
+3. Tell me about the last patient who said "not today." What did you say, and what happened?
+4. The last time a visit fell through, what did you do? Did you call the branch? Why or why not?
+5. The last time you were asked for an extra visit, what made you say yes or no?
+
+**Collect their wording verbatim.** Replace our drafted scripts with theirs wherever theirs is better. Then
+have someone outside the project play the patient and try the scripts aloud.
+
+Then go through the plays. Mark each **keep**, **change** or **kill**, and add what they do that we missed.
+
+**Next step for a play:** two or more clinicians say keep, and a scheduler or DCS sees no harm in it. Then try it
+in one branch for four weeks.
+
+**What to track in that trial:**
+
+| Measure | Why |
+|---|---|
+| First-visit start time | Tests 3.1 directly |
+| Refused visits, and how many were kept or moved within the week | Tests the refusal steps |
+| Cancelled slots refilled | Tests Decision 5 |
+| Time from offered gap to branch answer | Tests the branch's side of the deal |
+| Evening minutes on calls and charting | Shows whether clinicians gained anything |
+| Missed visits and patient complaints | Guardrail. If either rises, stop and look |
+
+Baselines for most of these don't exist yet. Collect two weeks before starting. Review them by branch, not as
+individual scorecards.
