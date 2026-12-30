@@ -1,6 +1,6 @@
 # Clinician Scheduling Playbook
 
-> **Draft v0.1, not for field use yet.** Part A is written for clinicians. Part B is for the project team:
+> **Draft v0.2, not for field use yet.** Part A is written for clinicians. Part B is for the project team:
 > where each play came from, what is unproven, and how to test it. No field clinician has reviewed this.
 > Every play works with HCHB as it is today and needs no new tool.
 
@@ -34,85 +34,103 @@ decisions shape how that week goes, and the early ones are worth the most.
 ## Featured: The patient conversation
 
 *Strong clinicians get the time they need most days, and patients still feel looked after. It's a skill, and
-it can be learned. Say these in your own words.*
+it can be learned. Use the approach and change the words until they sound like you.*
 
-### The five moves
+### The shape of a good ask
 
-1. **Lead with the reason, and make it theirs.** "I want to see that wound before you've been on your feet
-   all day" works better than "I have an opening."
-2. **Offer a window.** "What time works for you?" gives your day away.
-3. **Stop talking.** Let them answer. Most people talk themselves out of a good offer by filling the silence.
-4. **If they hesitate, ask why before you move.** The reason tells you whether to build around it or work
-   with it.
-5. **Close it.** Repeat the day and window, and have them write it on the home calendar.
+**Reason → window → quiet → close.**
+
+> "Mrs. Evans, I want to check your weight before breakfast, while the number means the most. I'll come
+> tomorrow between 8 and 10. Does that work?"
+>
+> *(Stop. Let her answer.)*
+>
+> "Great. Tomorrow, between 8 and 10. Would you put that on your calendar while I have you?"
+
+- **Reason:** one sentence, about them, and true.
+- **Window:** you name it. "What time works for you?" gives your day away.
+- **Quiet:** don't fill the silence with "or I could come later."
+- **Close:** say the day and window again, and get it written down.
 
 ### Landing the 8 or 9am visit
 
 | Approach | Sounds like |
 |---|---|
-| **Ask in person, before you leave** | "Let's set Thursday now. I'll come to you first, between 8 and 10." |
-| **Make first a benefit** | "If you're my first stop, I'm less likely to be running late." |
-| **Tie it to their care** | "I'd like to check your blood pressure early, before the day gets going." |
-| **Take away the pressure** | "Don't get dressed up or tidy for me. Robe and coffee is fine." |
-| **Offer two you can live with** | "I can do 8 to 10 or 9 to 11. Which is easier?" |
-| **Ask for a trial** | "Try the early time this week. If it's miserable, tell me and we'll rethink it." |
-| **Make it the routine** | "Let's make Tuesdays and Thursdays our mornings, so you never have to wonder." |
+| **Ask in person, before you leave** | "Let's set Thursday while I'm here. I'll come to you first, between 8 and 10." |
+| **Make first a benefit** | "First visit of the day is the one least likely to run late." |
+| **Take the work out of it** | "Don't get ready for me. Robe and coffee is fine." |
+| **Offer two you can live with** | "8 to 10, or 9 to 11?" |
+| **Ask for one try** | "Give me one early morning. If you hate it, tell me and we'll change it." |
+| **Make it a routine** | "How about Tuesdays and Thursdays are our mornings? Then you never have to wonder." |
 
-Use only reasons that are true for that patient. Trust is what makes the next call easy.
+### When they push back on the time
 
-### Hard limit or preference?
+**First, find out what kind of "no" it is.** Ask: *"What makes the morning hard?"*
 
 | Build around it | Work with it |
 |---|---|
 | Dialysis or a doctor's appointment | "After lunch is better" |
 | Caregiver must be present | "Not Mondays" |
-| Patient won't be home | "I'm not a morning person" |
+| Pain on waking, a water pill, help needed to dress | "I'm not a morning person" |
 
-A preference can hide a real reason: pain on waking, a water pill, a bad night, embarrassment about needing
-help to dress. Ask once, kindly. If there's a real reason, it moves to the left column and into the
-coordination note.
-
-### When they push back on the time
+Ask once, kindly. If there's a real reason, build around it and put it in the coordination note.
 
 | They say | Try |
 |---|---|
-| **"That's too early."** | "What makes the morning hard?" Then: "What if I came at the later end, closer to 10?" |
-| **"The other nurse comes at 2."** | "I know that's been working. My route is different, and mornings are when I can be reliable for you. Can we try it this week?" |
-| **"Just come whenever."** | "I'd rather you be able to count on me. Let's say between 8 and 10." |
-| **"I need an exact time."** | "I can't promise one honestly, because someone before you may need extra help. I can promise the window, and a call if I'm running late." |
-| **"Ask my daughter."** | "Happy to. Is she the one who needs to be there, or does she just keep the calendar?" Check who you're allowed to speak with. |
-| **"Call me tomorrow."** | "I'll pencil you in for 8 to 10 so you have a spot. Call me tonight if it won't work." Only if they agree to it. |
+| **"That's too early."** | "What makes the morning hard?" If it's preference: "Would closer to 10 be easier? I can aim for the back half of the window." |
+| **"The other nurse comes at 2."** | "I know you're used to 2. I can't get here then this week. I can do 8 to 10, or 9 to 11. Which is better?" |
+| **"Just come whenever."** | "I'd rather you know when to expect me. Let's say 8 to 10." |
+| **"I need an exact time."** | "I don't want to give you a time and miss it. I'll be there between 8 and 10, and I'll call when I'm on my way." |
+| **"Call me tomorrow."** | "I'd like to hold a spot for you now. Is 8 to 10 all right for the moment? If it changes, call me by 6 tonight." |
+| **"Ask my daughter."** | "Happy to. Does she need to be here, or does she keep the calendar?" Check that you're allowed to speak with her. |
 
 ### When they don't want the visit
 
-A refusal is information first and a scheduling problem second. **Ask, connect, shrink, move:**
+**Hear the "no" underneath the "no."** The words are often the same; the reason isn't. Start with:
+*"Okay. Tell me what's going on today."*
 
-1. **Ask:** "What's going on today?" Listen for pain, a fall, dizziness, low mood, confusion or trouble at home.
-2. **Connect** the visit to something they want: getting to church, the stairs, staying out of the hospital.
-3. **Shrink it:** offer a gentler visit, if that's still a clinically useful one.
-4. **Move it:** offer another day this week before you let it go.
+| What's underneath | You might hear | Try |
+|---|---|---|
+| **Something is wrong** | "I'm too tired." "It hurts too much." | "Is this your usual, or is today different?" If it's different, assess now. Don't just rebook. |
+| **Low energy or motivation** | "I don't feel like PT today." | "Thanks for telling me. We'll go at your pace today. You told me you want to manage the porch steps, and I'd like to keep you moving toward that. Can I still come?" |
+| **Doesn't see the point** | "I'm doing fine." | "I'm glad to hear it. What are you managing now that you couldn't two weeks ago? Let me check a few things, and we can talk about how much longer you need us." |
+| **Too many people** | "Somebody's here every day." | "That's a lot of knocks on the door. Let me look at who's coming when, and see if we can space it out." |
+| **Privacy or embarrassment** | "I don't need help bathing." | "It's strange having someone new help with that. What would make it more comfortable? You can do as much of it as you like yourself." |
+| **Life is happening** | "I have company." | "Enjoy them. I can come before they get here, or tomorrow between 9 and 11." |
 
-| They say | Try |
-|---|---|
-| **"I don't feel like PT today."** | "Fair enough. Is it pain, or just one of those days? Let me come and we'll go by how you feel. If all we do is check how you're moving, that still helps me." |
-| **"I'm too tired."** | "Is this your usual tired, or different?" If it's different, that's a reason to be seen or to call the physician, not to skip. |
-| **"I'm doing fine, I don't need it."** | "I'm glad. Let me see it for myself. If you're ready to need us less, that's a good conversation to have." |
-| **"It hurts too much."** | "Then I want to hear about that. When did it start?" Assess before you schedule anything. |
-| **"You people come too often."** | "That's a lot of knocks on the door. Let me see who's coming when, and whether we can spread it out." |
-| **"I have company."** | "Enjoy them. I can come before they arrive, or tomorrow between 9 and 11." |
+**If it's still no today,** make one real offer: *"Would tomorrow between 9 and 11 be better?"* Stay inside
+the same Sunday–Saturday week if you can.
 
 ### When no means no
 
 Patients have the right to refuse. Ask why once, make one real offer, then respect the answer.
 
-- **Don't** use guilt or fear, mention losing coverage as a threat, or invent a reason.
-- **Do** say: "That's your call, and I respect it. I'll let your doctor know we missed today. When can I see
-  you next?"
+> "That's your call, and I respect it. I'll let your doctor know we missed today. If anything changes
+> tonight, call the office. Can I put you down for Thursday?"
+
+- **Never** use guilt or fear, threaten loss of coverage, or invent a reason.
 - **Call your clinical manager or the physician the same day** if the refusal comes with new symptoms,
   confusion, a safety concern, or a treatment that can't wait. Use 911 for an emergency.
-- **If the same patient refuses again and again,** stop working on the time. Talk about the plan: goals,
-  frequency, and whether they want this care.
 - **Write down the reason in their words.** "Refused" tells the next person nothing.
+
+**When the same patient keeps refusing,** stop working on the time and talk about the plan:
+
+> "We've missed the last three visits, and I don't want to keep pushing something that isn't working for
+> you. What do you want to get out of this? What would you change?"
+
+Take the answer to your clinical manager and the physician. The plan may need to change.
+
+### Four calls that go wrong
+
+| Call | Say |
+|---|---|
+| **Voicemail** | "Hi, this is Dana, calling for Mrs. Evans about tomorrow morning. Please call me back at ___ by 6 tonight." No diagnosis, no visit type. |
+| **You're running late** | "I'm running behind, and I didn't want you wondering. I expect to be there by 11. Does that still work?" Call before the window closes, not after. |
+| **You have to move them** | "I need to change our time tomorrow, and I'm sorry about that. I can come between 1 and 3, or first thing Thursday. Which is better?" Don't share another patient's situation. |
+| **The caregiver decides** | "I know you're juggling a lot. What part of the day falls apart for you if I show up?" Plan around that, then offer a window. |
+
+**Memory loss:** call the caregiver, keep it to one sentence, and use the same time each visit.
+**Hearing loss or another language:** slow down and confirm in person, or use the interpreter line.
 
 ### Hold the line as a team
 
@@ -136,7 +154,7 @@ note: "Does well with 8 to 10. Needs 30 minutes' warning. Daughter leaves at 11.
   shift, and that mornings are likely.
 
 > **Say:** "We'll see you twice a week to start. I'll give you a two-hour window rather than an exact time,
-> because sometimes the patient before you needs more of me. You'd get the same from me."
+> because some visits need more of me than I planned. When yours does, you'll get that too."
 
 ## 2. Plan the week
 
@@ -280,7 +298,7 @@ Efficiency should buy you something. What it buys is your call.
 | **Conversation:** hard limit vs preference | Documented | Process facts, "day-before negotiation" |
 | **Conversation:** "don't feel like PT" can be talked through | Documented example, new wording | `[T:402-403]` |
 | **Conversation:** hold the line as a team | Documented problem, new remedy | `[T:389-390]` |
-| **Conversation:** five moves, all scripts, refusal steps | New | None. **Highest priority to test** |
+| **Conversation:** the shape of the ask, all scripts, the "no underneath the no" | New | None. **Highest priority to test** |
 | 1.1 Payer note first | Documented | CN-33, CN-13; process facts, "Authorization" |
 | 1.2 Right discipline now | Documented | CN-24, CN-45 |
 | 1.3 Record what you learn | Hypothesis | Workbook CL-07; the note itself is documented in process facts |
