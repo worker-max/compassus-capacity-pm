@@ -70,6 +70,6 @@ B("The product suggests. People decide.",
   "If two products are involved, the patient should still get one answer.")
 H("Where we'd like your help")
 P("We're still working through some of this, including what can be automated by text or phone, how long to look for coverage before calling the patient, and how your two products will share information. We'd like to hear what you've seen work.")
-P("We're also still checking parts of this with clinicians, schedulers and patients, so expect some of it to change. A more detailed reference with specific requirements is available when you need it.")
+P("We also still need to check parts of this with clinicians, schedulers and patients, so expect some of it to change. A more detailed reference with specific requirements is available when you need it.")
 d.core_properties.title="How scheduling works between people";d.core_properties.author="Compassus Home Health"
 d.save(pathlib.Path(__file__).parent/"Scheduling-People-Overview.docx")
