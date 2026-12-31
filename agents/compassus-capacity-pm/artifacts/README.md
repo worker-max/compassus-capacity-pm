@@ -52,6 +52,10 @@ renumbered.
 
 | File | What it is | Use it for |
 |---|---|---|
+| `Scheduling-People-Overview.docx` | **Start here for partners.** Three plain-language pages on how schedulers, clinicians and patients work together. Generator: `_scheduling-people-overview.gen.py` | The approachable version; the reference below is the detail |
+| `Scheduling-Dynamics-Reference.pdf` | **Partner-facing reference** (draft v0.1): scheduler–clinician and clinician–patient dynamics, who decides, 41 testable requirements (IX-01…IX-41), walk-throughs, open decisions | The document for the two product partners. Voice agent is out of scope |
+| `scheduling-dynamics.html`, `_scheduling-dynamics.gen.py` | Source and generator for the above. Edit the generator only | Editing the reference |
+| `scheduling-dynamics-trace.md` | **INTERNAL, never send to partners.** Where each IX requirement came from | Defending or challenging a requirement |
 | `Capacity-Scheduling-One-Pager.pdf` | One A4 landscape page: three categories, primary variables only | The handout. Meetings, email, print |
 | `capacity-scheduling-one-pager.html` | Source for the PDF above | Edit here, then re-render |
 | `Capacity-Scheduling-Variable-Reference.pdf` | Three A4 landscape pages, one per category, carrying every variable | The supporting handout. Pairs with the one-pager as a 4-page set |
